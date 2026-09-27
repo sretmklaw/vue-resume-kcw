@@ -51,7 +51,7 @@
                 "links": [
                     {"faIcon": "fa-solid fa-cubes", "href": "https://rebrickable.com/", "id": "Rebrickable.com"}
                 ],
-                "description": "Kizhi Pogost is a historical wooden church located on Lake Onega in northern Russia dating from the 17th century. With twenty-two domes, the Transfiguration Church is the largest wooden structure in the world build without structural nails. It was listed as a UNESCO World Heritage site in 1990. 3166 pieces.",
+                "description": "Kizhi Pogost is a historical wooden church located on Lake Onega in northern Russia dating from the 17th century. With twenty-two domes, the Transfiguration Church is the largest wooden structure in the world built without structural nails. It was listed as a UNESCO World Heritage site in 1990. 3166 pieces.",
                 "tags": ["church", "russia", "orthodox"]
             },
 
@@ -104,7 +104,20 @@
                     {"faIcon": "fa-solid fa-cubes", "href": "https://rebrickable.com/mocs/MOC-246056/Kendric%20Walters/dome-of-the-rock/#details", "id": "Rebrickable.com"}
                 ],
                 "description": "The Dome of the Rock is an octagonal shrine built at the end of 7th Century A.D. in the Old City of Jerusalem. It guards a limestone outcropping which adherents of Judaism, Christianity, and Islam historically venerated as the burial place of the first man Adam, the altar of the Prophet Abraham, and the foundation of King Solomon’s Temple. The building is artistically significant as the oldest surviving Islamic monument, while also exhibiting the synthesis of Byzantine Christian and Jewish faience and mosaic styles. 1726 pieces.",
-                "tags": ["tomb", "jerusalem", "islamic"]
+                "tags": ["shrine", "jerusalem", "islamic"]
+            },
+
+            {
+                "id": "mogaocaves",
+                "title": "Buddhist Shrine - Mogao Caves",
+                "subtitle": "Dunhuang, China",
+                "logoUrl": "images/interests/lego-mogaocaves.png",
+                "previewUrl": "images/interests/lego-mogaocaves.png",
+                "links": [
+                    {"faIcon": "fa-solid fa-cubes", "href": "https://rebrickable.com/", "id": "Rebrickable.com"}
+                ],
+                "description": "The Mogao Caves, or Thousand Buddha Caves, is a sprawling complex of intricately-painted grottos built in China’s Gansu Province on the Silk Road trade route with India between the 4th-14th Centuries A.D. Its most notable sites, including the Great Buddha of Cave 96, were installed in the Tang Dynasty. At 35.5 meters (116 ft.), this painted stucco Maitreya depicts the apocalyptic figure destined to restore order to the cosmos at the end of the current age, and is the fifth largest stone Buddha figure in the world. 2212 pieces.",
+                "tags": ["shrine", "china", "buddhist"]
             }
         ],
 
@@ -120,6 +133,19 @@
                 ],
                 "description": "A playable recreation of Central Asia from the 8th-17th Centuries A.D. including major cities and landmarks such as Samarkand, Delhi, Nishapur, and Lanzhou. Simulate the perennial rise and fall of medieval nomadic empires, including the Gokturks, Uighurs, Seljuks, Qarakhitans, and Qarakhanids. Players can relive the adventures of Tughril Beg, Mahmud of Ghazni, Ghiyathuddin Tughluq, Genghis Khan, Tamerlane,  and even the Tang Dynasty's \"Pacification of the West\" under Su Dingfang.",
                 "tags": ["turks", "tatars", "persians", "hindustanis", "mongols", "chinese"]
+            },
+
+            {
+                "id": "chinesedynasties",
+                "title": "Chinese Dynasties - The Mandate of Heaven",
+                "subtitle": "Late Classical China",
+                "logoUrl": "images/interests/aoe2-chinesedynasties.png",
+                "previewUrl": "images/interests/preview-chinesedynasties.gif",
+                "links": [
+                    {"faIcon": "fa-solid fa-globe", "href": "https://www.ageofempires.com/mods/", "id": "AoE2 Mods Page"}
+                ],
+                "description": "A playable recreation of the \"Middle Kingdom\" from the 3rd-13th Centuries A.D. centered on the traditional capitals of Chang'an/Xian, Chengdu, Kaifeng, and Hangzhou. Simulate the consolidation of power following the Three Kingdoms period, or the barbarian invasions of the Tang, Sui, and Sung empires. While fending off barbarian invasions from the northern steppes, contend with the powerful Kingdom of Dali in the south and incessant raids by Japanese pirates along the coasts.",
+                "tags": ["chinese", "shu", "wei", "wu", "jurchens", "khitans", "koreans", "vietnamese"]
             },
 
             {
@@ -146,19 +172,6 @@
                 ],
                 "description": "A playable recreation of the Fertile Crescent, Asia Minor, and Eastern Mediterranean from the 20th-1st Centuries B.C. Simulate the rise and fall of the Egyptian New Kingdom, Greek and Phoenician city-states, and successive Babylonian and Assyrian empires. Govern the world's first complex societies from Memphis and Thebes, Athens and Sparta, Babylon, Nineveh, and Carthage.",
                 "tags": ["egyptians", "greeks", "babylonians", "assyrians", "hittites", "carthaginians"]
-            },
-
-            {
-                "id": "chinesedynasties",
-                "title": "Chinese Dynasties - The Mandate of Heaven",
-                "subtitle": "Late Classical China",
-                "logoUrl": "images/interests/aoe2-chinesedynasties.png",
-                "previewUrl": "images/interests/preview-chinesedynasties.gif",
-                "links": [
-                    {"faIcon": "fa-solid fa-globe", "href": "https://www.ageofempires.com/mods/", "id": "AoE2 Mods Page"}
-                ],
-                "description": "A playable recreation of the \"Middle Kingdom\" from the 3rd-13th Centuries A.D. centered on the traditional capitals of Chang'an, Chengdu, Luoyang, and Hangzhou. Simulate the consolidation of power following the Three Kingdoms period, or the barbarian invasions of the Tang, Sui, and Sung empires. While fending off barbarian invasions from the northern steppes, contend with the powerful Kingdom of Dali in the south and incessant raids by Japanese pirates along the coasts.",
-                "tags": ["chinese", "jurchens", "khitans", "shu", "wei", "wu"]
             },
 
             {
