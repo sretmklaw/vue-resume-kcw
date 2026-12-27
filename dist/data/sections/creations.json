@@ -73,7 +73,7 @@
                 "title": "Dravidian Temple - Meenakshi Gopuram",
                 "subtitle": "Madurai, India",
                 "logoUrl": "images/interests/lego-meenakshi.png",
-                "previewUrl": "images/interests/lego-meenakshi.png",
+                "previewUrl": "images/interests/preview-meenakshi.gif",
                 "links": [
                     {"faIcon": "fa-solid fa-cubes", "href": "https://rebrickable.com/", "id": "Rebrickable.com"}
                 ],
@@ -112,7 +112,7 @@
                 "title": "Buddhist Shrine - Mogao Caves",
                 "subtitle": "Dunhuang, China",
                 "logoUrl": "images/interests/lego-mogaocaves.png",
-                "previewUrl": "images/interests/lego-mogaocaves.png",
+                "previewUrl": "images/interests/preview-mogaocaves.gif",
                 "links": [
                     {"faIcon": "fa-solid fa-cubes", "href": "https://rebrickable.com/", "id": "Rebrickable.com"}
                 ],
